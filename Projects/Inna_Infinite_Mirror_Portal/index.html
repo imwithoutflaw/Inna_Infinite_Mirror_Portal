@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Infinite Mirror Portal</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Back button -->
+    <a href="/" class="back-button">← Späť na portál</a>
+
+    <div class="container">
+
+        <h1>Infinite Mirror Portal</h1>
+
+        <p class="subtitle">
+            Upload an image and transform it into a neon infinite mirror universe.
+        </p>
+
+        <div class="controls">
+            <input type="file" id="imageUpload" accept="image/*">
+
+            <button data-mode="mirror">Infinite Mirror</button>
+            <button data-mode="kaleidoscope">Kaleidoscope</button>
+            <button data-mode="tiles">Mirror Tiles</button>
+            <button data-mode="glitch">Mouse Glitch</button>
+
+            <button id="fullscreenBtn">Fullscreen</button>
+            <button id="saveBtn">Save PNG</button>
+
+            <div class="sliders">
+            <label>
+                Speed
+                <input type="range" id="speedSlider" min="0" max="3" step="0.1" value="1">
+             </label>
+
+            <label>
+                Mouse power
+                <input type="range" id="mouseSlider" min="0" max="3" step="0.1" value="1">
+            </label>
+
+            <label>
+                Zoom
+                <input type="range" id="zoomSlider" min="0.5" max="2" step="0.1" value="1">
+            </label>
+        </div>
+
+        </div>
+
+        <canvas id="mirrorCanvas"></canvas>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
